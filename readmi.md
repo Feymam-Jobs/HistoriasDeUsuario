@@ -1,4 +1,4 @@
-# 📦 Inventario de Productos en Python (Inventario.py)
+# Inventario de Productos en Python (Inventario.py)
 
 ## Descripción
 
@@ -74,3 +74,44 @@ def main():
 
 if __name__ == "__main__":
     main()
+```
+
+---
+
+## Instrucciones para probar el código
+
+1. Asegúrate de tener Python instalado en tu sistema. Puedes verificarlo ejecutando `python --version` en tu terminal.
+2. Descarga este proyecto desde GitHub usando el siguiente comando:
+
+   ```bash
+   git clone https://github.com/Feymam-Jobs/HistoriasDeUsuario.git
+   ```
+
+3. Navega al directorio del proyecto:
+
+   ```bash
+   cd HistoriasDeUsuario
+   ```
+
+4. Ejecuta el programa con el siguiente comando:
+
+   ```bash
+   python Inventario.py
+   ```
+
+5. Sigue las instrucciones en pantalla para registrar un producto y calcular su costo total.
+
+---
+
+## Próximos pasos
+
+- Agregar funcionalidad para guardar los datos en un archivo.
+- Implementar una interfaz gráfica para mejorar la experiencia del usuario.
+- Permitir la gestión de múltiples productos en un inventario.
+
+## Recomendaciones importantes
+
+1. Tener instalado python (version de preferencia 3.12) y agregada al PATCH de lo contrario ingresar al siguiente link y seguir los pasos para la descarga y la instalacion segun el sistema operativo https://www.python.org/downloads/
+
+2. Tener instralado git de forma local para poder hacer la clonacion con exito de contrario ingrese al siguiente linK: https://git-scm.com/
+

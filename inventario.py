@@ -1,3 +1,4 @@
+from productos import productos  # type: ignore
 # Historias de usuario:
 
 #nombre_producto = input("Por favor, ingresa el nombre del producto: ")
@@ -27,17 +28,26 @@ RESET = "\033[0m"
 def main():
     print(VERDE + "----------- BIENVENIDO AL INVENTARIO DE PRODUCTOS -----------" + RESET)
 
-    # Nombre del producto
-    nombre_producto = input(AMARILLO + "Ingrese el nombre del producto: " + RESET)
+    while True:
+     nombre_producto = input(AMARILLO + "Ingrese el nombre del producto: " + RESET)
+
+     if nombre_producto.strip() == "":
+        print(ROJO + "El nombre no puede estar vacío." + RESET)
+
+     elif nombre_producto.isdigit():
+        print(ROJO + "El nombre no puede ser un número. Por favor, ingrese un nombre para continuar." + RESET)
+
+     else:
+          break
 
     # Precio del producto
     while True:
         try:
-            precio = float(input(AZUL + "Ingrese el precio del producto: " + RESET))
+            precio = int(input(AZUL + "Ingrese el precio del producto: " + RESET))
             if precio >= 0:
                 break
             else:
-                print(ROJO + "El precio no puede ser negativo." + RESET)
+                print(ROJO + "El precio no puede ser negativo o decimal." + RESET)
         except ValueError:
             print(ROJO + "Entrada inválida. Ingrese un número válido." + RESET)
 
